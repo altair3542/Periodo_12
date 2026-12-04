@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscripciones</title>
+</head>
+<body>
+  <h1>Inscribete en Aula abierta.</h1>
+
+  <form action="revision.html" method="get">
+    <label for="curso-elegido">Curso (obligatorio)</label>
+
+    <select name="curso" id="curso-elegido" required>
+      <option value="">Elige un curso</option>
+      <option value="web-basica">Programación Web Basica</option>
+      <option value="escritura">Escritura para la Web</option>
+    </select>
+
+    <fieldset>
+      <legend>Turno (obligatorio)</legend>
+
+      <label>
+        <input type="radio" name="turno" value="mañana" required>
+          Mañana
+      </label>
+      <label>
+      <input type="radio" name="turno" value="tarde" required>
+        Tarde
+      </label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Materiales de apoyo (opcionales)</legend>
+      <label>
+        <input type="checkbox" name="material" value="guia">
+        Guia PDF
+      </label>
+      <label>
+        <input type="checkbox" name="material" value="codigo">
+        Codigo del dia.
+      </label>
+    </fieldset>
+
+    <button type="submit">Revisar selección</button>
+  </form>
+
+
+</body>
+</html>
